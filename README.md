@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 # 🤩 Awesome-Android-Apks
@@ -188,7 +190,7 @@ Sharing this with the world in the hope that anyone curious about software and p
 - [Sharing](https://f-droid.org/en/packages/com.ammar.sharing/) - Another local file‑sharing solution, but the **crazy** part is that it uses the HTTP protocol and only needs this app on the sender's phone. After starting the service/server on the phone, the other phone can access the UI from a browser to receive files, which will be downloaded.
 - [Delta](https://delta.shadoe.dev/) - A hotspot manager for Android. Normally, many phones don't have an option to block users. This app allows you to block users and also provides some other handy features.
 - [PlainApp](https://github.com/ismartcoding/plain-app) 🔥 - This is really crazy, and I guarantee you will fall in love with this app. This is an open‑source, ad‑free, minimal‑looking, powerful app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop and also contains messaging interface to send text/info locally between devices. It also provides a gallery‑like UI to explore photos just like you do on your phone.
-- [Network Switch](https://github.com/aunchagaonkar/NetworkSwitch) 🔥 - This is really crazy, **Allows** to swtich network mode between 4G to Auto mode directly from quick settings panel as a **Tile**. (can be customize as needed)
+- [Network Switch](https://github.com/aunchagaonkar/NetworkSwitch) 🔥 - This is really crazy, **Allows** to switch network mode between 4G to Auto mode directly from quick settings panel as a **Tile**. (can be customize as needed)
 
 <p><a href="#table-of-contents">↑ Back to Top</a></p>
 
